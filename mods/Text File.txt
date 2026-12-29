@@ -1,6 +1,6 @@
 ## (For best mod experience, it's preferable you download instead the latest and compatible versions of each mods)
 
-txnilib-neoforge-1.0.84-1.21.1.Jo.r
+txnilib-neoforge-1.0.84-1.21.1.Jor
 redirected-neoforge-1.0.0-1.81.1.Jor
 sable_player_ragdoll-1.81.1-0.8.7.Jar
 create_power_loader-2.0.S-mcl.81.1.Jar
